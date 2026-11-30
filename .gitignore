@@ -1,0 +1,23 @@
+# Cache e arquivos gerados pelo editor do Godot 4
+.godot/
+*.tmp
+*.translation
+
+# Builds exportados (o executavel vai na aba Releases do GitHub)
+dist/
+build/
+*.exe
+*.pck
+*.zip
+*.apk
+*.aab
+
+# Godot no Windows / Mono
+.mono/
+data_*/
+mono_crash.*.json
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
